@@ -62,7 +62,7 @@ The program around the page
     Electron and Chromium
     Licence: MIT and others: LICENSE and LICENSES.chromium.html beside the program
 
-Made here: the island, the buildings, most cars and machines, some of the guns and tools, the wild flowers,
+Made here: the island, the buildings, the anchor, most cars and machines, some of the guns and tools, the wild flowers,
 explosions, smoke, clouds, blood and the signs (their names are made up; the letters on them are drawn with open fonts);
 the furniture, the paintings, photographs, rugs and house plants, and the music of the record player and the radio.
 
