@@ -34,7 +34,11 @@ The sounds
     Cut and mixed from recordings by the people named below under "The sounds, one by one".
     Licence: CC0, CC BY and CC BY-SA. The sound files as they are here may be shared under CC BY-SA 4.0
 
-The voice on the radio, the shouts of the militia
+What the militia scream and say
+    Made by a computer: VoxCPM2 by OpenBMB, https://huggingface.co/openbmb/VoxCPM2. The three voices were invented from a description in words; the words are ours and no real person says them.
+    Licence: Apache 2.0 (the program and its weights); it is not part of the game
+
+The voices on the radio and of the machines
     Spoken by a computer: Kokoro-82M by hexgrad, https://huggingface.co/hexgrad/Kokoro-82M, blends of two or three of its voices, run with kokoro-onnx by thewh1teagle. The words are ours and no real person says them.
     Licence: Apache 2.0 (the model and its voices), MIT (kokoro-onnx); neither is part of the game
 
@@ -69,7 +73,8 @@ The program around the page
 Made here: the island, the buildings, the Quantum Computer, most cars and machines, some of the guns and
 tools, the wild flowers, explosions, smoke, clouds, blood and the signs (their names are made up; the
 letters on them are drawn with open fonts); the furniture, the paintings, photographs, rugs and house
-plants, the music of the record player and the radio, the sound of the rain, the crossbow, nail gun, arc gun,
+plants, all the music, the sound of the rain and of the savanna,
+the swamp, the autumn woods and the ash land, the plants that grow only there, the crossbow, nail gun, arc gun,
 rail gun, spear, shock baton and the shock, cold and collapse grenades with their sounds, and the sounds that
 only tell the player something.
 
