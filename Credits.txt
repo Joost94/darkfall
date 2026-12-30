@@ -26,6 +26,11 @@ Guns, tools, grenades and two of the vehicles (parted, cut to measure and repain
     Jean PFP (Double Barrel Shotgun); artie31 (Lowpoly soviet jeep); DREAM_SEARCH_REPEAT (cross-country vehicle)
     Licence: CC0
 
+Barrels, army crates, tyres, bins, hydrant, stove, statue, the dead trunk, the stones round the campfire,
+some of the sofas, chairs, tables and the bookcase (brought to size and made simpler here)
+    3D models from Poly Haven, polyhaven.com
+    Licence: CC0
+
 How the dead walk, crouching, sidestepping
     "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
     Licence: free to use, with that line
