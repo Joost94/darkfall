@@ -1,91 +1,114 @@
-WHOSE WORK IS IN THIS
+DARKFALL: WHOSE WORK IS IN THIS
 
-Nothing here comes from the Unreal Engine or Epic's content.
+What others made and this game uses is named here, with who made it and under which licence. Nearly all of it was changed for the
+game: cut, mixed, brought to size, made simpler or repainted. Nobody named here has looked at this game or stands behind it.
 
-Surface photographs (ground, walls, bark, leaves, cloth)
+
+PICTURES, MODELS AND MOVEMENTS
+
+Surface photographs (ground, walls, wood, bark, leaves, cloth)
     Poly Haven, polyhaven.com
     ambientCG, ambientcg.com (roof tiles, steel)
-    Licence: CC0
+    Licence: CC0 (https://creativecommons.org/publicdomain/zero/1.0/)
 
 The people, living and dead: bodies, faces, clothes; many of their movements
-    Microsoft Rocketbox avatar library, github.com/microsoft/Microsoft-Rocketbox
+    Microsoft Rocketbox avatar library, https://github.com/microsoft/Microsoft-Rocketbox
     Copyright (c) 2020 Microsoft (repainted here: dirt, wounds, the dead's skin and eyes)
     Licence: MIT, in full at the end of this list
 
 Your own hands and arms
-    MakeHuman, makehumancommunity.org
+    MakeHuman, makehumancommunity.org (the body they were cut from; skin, gloves and sleeves were made here)
     Licence: CC0 (the data)
-
-Guns, tools, grenades and two of the vehicles (parted, cut to measure and repainted here)
-    3D models by Sint.fyi, CC BY 4.0, https://github.com/inhabitants/sint-3d
-    Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
-    Poly Haven, polyhaven.com: pistol, bolt action rifle, machete, sword, stick grenade, axe, pick, spade, hammers
-    Licence: CC0
-    From OpenGameArt.org: nisu (M4A1 Assault Rifle); LonesomeDucky (AKM, Rifle Scope, Old Wooden Baseball Bat,
-    Mk2 Grenade); loafbrr_1 (Revolver Game Asset, Chainsaw); Lucian Pavel (Flamethrower, Hunting Rifle, Sticky-Bomb);
-    Jean PFP (Double Barrel Shotgun); artie31 (Lowpoly soviet jeep); DREAM_SEARCH_REPEAT (cross-country vehicle)
-    Licence: CC0
-
-Barrels, army crates, tyres, bins, hydrant, stove, statue, the dead trunk, the stones round the campfire,
-some of the sofas, chairs, tables and the bookcase (brought to size and made simpler here)
-    3D models from Poly Haven, polyhaven.com
-    Licence: CC0
 
 How the dead walk, crouching, sidestepping
     "The data used in this project was obtained from mocap.cs.cmu.edu. The database was created with funding from NSF EIA-0196217."
     Licence: free to use, with that line
 
+Some of the guns, tools and grenades, and two vehicles (parted, cut to measure, made simpler and repainted here)
+    3D models by Sint.fyi, https://github.com/inhabitants/sint-3d : pump shotgun, machine pistol, drum submachine gun, marksman
+    rifle, smoke grenade, flashbang, directional mine, demolition charge, medkit, ammunition crate, jerrycan
+    Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+    Poly Haven, polyhaven.com: pistol, bolt action rifle, machete, sword, stick grenade, axe, pick, spade, hammer, sledgehammer
+    Licence: CC0
+    From OpenGameArt.org: nisu (M4A1 Assault Rifle); LonesomeDucky (AKM, Rifle Scope, Old Wooden Baseball Bat, Mk2 Grenade);
+    loafbrr_1 (Chainsaw); Lucian Pavel (Flamethrower, Hunting Rifle, Sticky-Bomb); Jean PFP (Double Barrel Shotgun);
+    artie31 (Lowpoly soviet jeep); DREAM_SEARCH_REPEAT (cross-country vehicle)
+    Licence: CC0
+
+Barrels, army crates, tyres, bins, hydrant, stove, statue, dead trunks, the stones round the campfire, the bed frame, the
+nightstand, the bookcase, and some of the sofas, chairs, stools and tables (brought to size and made simpler here)
+    3D models from Poly Haven, polyhaven.com
+    Licence: CC0
+
+Letters on the screen
+    Barlow Semi Condensed, Copyright 2017 The Barlow Project Authors
+    Licence: SIL Open Font License 1.1, in full in assets/fonts/OFL.txt
+    The letters painted on signs were drawn with other open fonts (Anton, Cardo, Lora, Montserrat, Poppins and others, all SIL Open
+    Font License); those fonts are not part of the game.
+
+
+SOUNDS AND VOICES
+
 The sounds
-    Cut and mixed from recordings by the people named below under "The sounds, one by one".
+    Cut and mixed here from recordings by the people named below under "The sounds, one by one"; which recordings went into which
+    sound is in Sounds.txt. The voices and steps of the giant machines, the horns and the bursting tyre were made
+    from those same recordings, slowed down and laid over each other, and from tones and noise made here.
     Licence: CC0, CC BY and CC BY-SA. The sound files as they are here may be shared under CC BY-SA 4.0
+    (https://creativecommons.org/licenses/by-sa/4.0/)
 
 What the militia scream and say
-    Made by a computer: VoxCPM2 by OpenBMB, https://huggingface.co/openbmb/VoxCPM2. The three voices were invented from a description in words; the words are ours and no real person says them.
+    Made by a computer: VoxCPM2 by OpenBMB, https://huggingface.co/openbmb/VoxCPM2. The three voices were invented from a description
+    in words; the words are ours and no real person says them.
     Licence: Apache 2.0 (the program and its weights); it is not part of the game
 
 The voices on the radio and of the machines
-    Spoken by a computer: Kokoro-82M by hexgrad, https://huggingface.co/hexgrad/Kokoro-82M, blends of two or three of its voices, run with kokoro-onnx by thewh1teagle. The words are ours and no real person says them.
+    Spoken by a computer: Kokoro-82M by hexgrad, https://huggingface.co/hexgrad/Kokoro-82M, blends of two or three of its voices, run
+    with kokoro-onnx by thewh1teagle. The words are ours and no real person says them.
     Licence: Apache 2.0 (the model and its voices), MIT (kokoro-onnx); neither is part of the game
 
-Letters on the screen
-    Barlow Semi Condensed, The Barlow Project Authors
-    Licence: SIL Open Font License (assets/fonts/OFL.txt)
 
-Drawing
-    three.js
-    Licence: MIT
+LARGER PICTURES, PICTURES IN BETWEEN, LESS DELAY
 
-How a small picture is built up to a large one, and one made between two (own shaders, after its ideas)
-    FidelityFX Super Resolution 2 and 3 in the FidelityFX SDK 1.1.4, gpuopen.com, Copyright (C) 2024 Advanced Micro Devices, Inc.
+AMD FSR™
+    This game uses AMD FSR Upscaling and AMD FSR Frame Generation from the AMD FSR SDK 2.4.0.
+    Copyright (C) Advanced Micro Devices, Inc. AMD, FidelityFX, FSR and Radeon are trademarks of Advanced Micro Devices, Inc.
+    Licence: MIT, in full in "FidelityFX licence.md" in upscaling/amd, with the notices of what is inside those files. The game runs
+    without that folder too.
+
+The game's own way to build a large picture up from small ones, and one between two (own code, after its ideas)
+    FidelityFX Super Resolution 2 and 3 in the FidelityFX SDK 1.1.4, gpuopen.com
+    Copyright (C) 2024 Advanced Micro Devices, Inc.
     Licence: MIT, in full at the end of this list
 
-Physics
-    Jolt Physics by Jorrit Rouwe, as jolt-physics
-    Licence: MIT
 
-Tree shapes
-    ez-tree by Daniel Greenheck
-    Licence: MIT
+THE PROGRAM
 
-Network
-    ws
-    Licence: MIT
+Drawing: wgpu and naga, the gfx-rs developers. MIT or Apache 2.0
+Window, keys and mouse: winit, the winit contributors. Apache 2.0
+Menus: egui by Emil Ernerfeldt. MIT or Apache 2.0
+Physics: Rapier and Parry by Dimforge. Apache 2.0
+How wheels, gears and tracks behave: written after Jolt Physics, Copyright 2021 Jorrit Rouwe. MIT, in full at the end of this list
+Chance numbers in some shaders: after "Hash without Sine", Copyright (c) 2014 David Hoskins. MIT, in full at the end of this list
+Sound card: cpal, the RustAudio developers. Apache 2.0
+Reading the sounds: Symphonia 0.6.1 by Philip Deljanov. Mozilla Public License 2.0 (https://mozilla.org/MPL/2.0/). It is used
+unchanged; its source code is at https://github.com/pdeljanov/Symphonia
+Echoes: rustfft and realfft. MIT or Apache 2.0
+The language's own library: The Rust Project Developers. MIT or Apache 2.0
+All libraries in the program are named in Licences.txt beside the program, with the texts of their licences. Where a
+library may be used under the MIT or the Apache 2.0 licence and has no text of its own there, it is used under Apache 2.0.
 
-The program around the page
-    Electron and Chromium
-    Licence: MIT and others: LICENSE and LICENSES.chromium.html beside the program
 
-Made here: the island, the buildings, the Quantum Computer, most cars and machines, some of the guns and
-tools, the wild flowers, explosions, smoke, clouds, blood and the signs (their names are made up; the
-letters on them are drawn with open fonts); the furniture, the paintings, photographs, rugs and house
-plants, all the music, the sound of the rain and of the savanna,
-the swamp, the autumn woods and the ash land, the plants that grow only there, the crossbow, nail gun, arc gun,
-rail gun, spear, shock baton and the shock, cold and collapse grenades with their sounds, and the sounds that
-only tell the player something.
+MADE FOR THIS GAME
+
+The land and everything built on it, the Quantum Computer, the extraction points, all vehicles, planes and helicopters but the two
+named above (shaped after real kinds, of no make), the machines small and large, the other guns and tools and what can be fitted to
+guns, what the guilds of the militia wear on their heads, trees, bushes, wild flowers, ivy and vines (leaves and bark from the
+photographs named above), clouds, rain, explosions, smoke, blood, the signs (their names are made up), the other furniture, the
+paintings, photographs, rugs and house plants, the pictures in the menus, all the music, the sound of the rain, the savanna, the
+swamp, the autumn woods and the ash land, and the sounds that only tell the player something.
 
 
 THE SOUNDS, ONE BY ONE
-
 
 CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
   Bart K: https://opengameart.org/content/25-spooky-sound-effects
@@ -95,7 +118,6 @@ CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
 CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   AderuMoro: https://freesound.org/people/AderuMoro/sounds/213295/
   alex36917: https://freesound.org/people/alex36917/sounds/585604/
-  Audionautics: https://freesound.org/people/Audionautics/sounds/133968/
   CGEffex: https://freesound.org/people/CGEffex/sounds/100772/
   cmusounddesign: https://freesound.org/people/cmusounddesign/sounds/84708/
   datasoundsample: https://freesound.org/people/datasoundsample/sounds/638636/
@@ -112,10 +134,8 @@ CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   JoelAudio: https://freesound.org/people/JoelAudio/sounds/135452/ https://freesound.org/people/JoelAudio/sounds/135453/
   klankbeeld: https://freesound.org/people/klankbeeld/sounds/181954/
   LittleRobotSoundFactory: https://freesound.org/people/LittleRobotSoundFactory/sounds/316208/
-  MATRIXXX_: https://freesound.org/people/MATRIXXX_/sounds/473846/
   missozzy: https://freesound.org/people/missozzy/sounds/169841/
   nhaudio: https://freesound.org/people/nhaudio/sounds/275402/
-  nicola_ariutti: https://freesound.org/people/nicola_ariutti/sounds/335365/
   nuFF3: https://freesound.org/s/477390/ https://freesound.org/s/477391/ https://freesound.org/s/477392/ https://freesound.org/s/477394/ https://freesound.org/s/477395/ https://freesound.org/s/477396/
   pfranzen: https://freesound.org/people/pfranzen/sounds/387177/
   phantastonia: https://freesound.org/people/phantastonia/sounds/273152/
@@ -126,18 +146,18 @@ CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 
 CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
   -sihiL: https://freesound.org/people/-sihiL/sounds/213848/
+  Audionautics: https://freesound.org/people/Audionautics/sounds/133968/
   battlestar10: https://soundbible.com/1666-M1-Garand-Gunfire.html
   blouhond: https://freesound.org/people/blouhond/sounds/163604/
   bmlake: https://freesound.org/people/bmlake/sounds/251617/
-  Brandon Morris: https://opengameart.org/content/osare-minotaur-sounds
   Flammos: https://freesound.org/s/613205/
   Glaneur de sons: https://freesound.org/people/Glaneur%20de%20sons/sounds/34172/
-  GoodSoundForYou: https://soundbible.com/2120-9mm-Gunshot.html#
+  GoodSoundForYou: https://soundbible.com/1998-Gun-Fire.html
   juskiddink: https://freesound.org/people/juskiddink/sounds/121565/
   klankbeeld: https://freesound.org/people/klankbeeld/sounds/176278/ https://freesound.org/people/klankbeeld/sounds/324409/ https://freesound.org/people/klankbeeld/sounds/339699/ https://freesound.org/people/klankbeeld/sounds/432780/ https://freesound.org/people/klankbeeld/sounds/436105/ https://freesound.org/people/klankbeeld/sounds/507383/ https://freesound.org/people/klankbeeld/sounds/520904/ https://freesound.org/people/klankbeeld/sounds/580316/
   kwahmah_02: https://freesound.org/people/kwahmah_02/sounds/255851/
   Michel Baradari: http://opengameart.org/content/15-monster-gruntpaindeath-sounds http://opengameart.org/content/4-projectile-launches http://opengameart.org/content/chaingun-pistol-rifle-shotgun-shots
-  Mike Koenig: https://soundbible.com/1998-Gun-Fire.html
+  Mike Koenig: https://soundbible.com/2120-9mm-Gunshot.html
   original_sound: https://freesound.org/people/original_sound/sounds/376818/
   passAirmangrace: https://freesound.org/people/passAirmangrace/sounds/340883/
   Peter Havran (Raven2236): https://freesound.org/people/MaxDemianAGL/sounds/183603/
@@ -148,15 +168,22 @@ CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
   toxicwafflezz: http://www.freesound.org/people/toxicwafflezz/sounds/150839/
   WEL: https://soundbible.com/1575-High-Definition-Machine-Gun.html
 
-CC0 (given away without conditions)
-  adharca, ali-6868, ani_music, Anthousai, aoristos, artisticdude, Ashe Kirk, bananplyte, Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney, borq1, Breviceps, chewiesmissus, chromakei, cmusounddesign & egomassive, Danjocross, dawidwmika, deleted_user_4541234, deleted_user_7146007, diligentcircle, dmoran87, duesto, eardeer, egomassive, EZduzziteh, f3bbbo, Fabrizio84, FiveBrosStopMosYT, FlatHill, florianreichelt, FuzzyTuesday, GiocoSound, guyburns, Iwan Gabovitch, j1987, jackthemurray, Joth, Kenney, Kinoton, kretopi, kyles, Legnalegna55, LeMudCrab, Ljudbank, logant547, magnuswaker, mateusboga, mazlyn, micahlg, Modding, monotraum, morganpurkis, MrPokephile, NenadSimic, Nic3_one, Nox_Sound, nuncaconoci, orangesheepdog, oscaraudiogeek, pagancow, Paul368, pauliuw, PaulMorek, qubodup, rakurka, RazzDaSpazz, Reitanna, Rolly-SFX, rsn267, Ryanz-Official, samulis, shastrocks, sickfin, SilentStrikeZ, soularitysound, Soundscape_Leuphana, Spring Spring, super8ude, superfreq, Teebee_Deael, teeeece, thecluegeek, themightyglider, Thimras, This_Is_A_Hoax, tompallant, tonsil5, unfa, vabadus, wadaltmon
+CC0 (given away without conditions; the page of each is in Sounds.txt)
+  Brandon Morris: https://opengameart.org/content/osare-minotaur-sounds
+  MATRIXXX_: https://freesound.org/people/MATRIXXX_/sounds/473846/
+  nicola_ariutti: https://freesound.org/people/nicola_ariutti/sounds/335365/
+  adharca, ali-6868, ani_music, Anthousai, aoristos, artisticdude, Ashe Kirk, bananplyte, Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney, borq1, Breviceps, chewiesmissus, chromakei, Danjocross, dawidwmika, deleted_user_4541234, deleted_user_7146007, diligentcircle, dmoran87, duesto, eardeer, egomassive, EZduzziteh, f3bbbo, Fabrizio84, FiveBrosStopMosYT, FlatHill, florianreichelt, FuzzyTuesday, GiocoSound, guyburns, Iwan Gabovitch, j1987, jackthemurray, Joth, Kenney, Kinoton, kretopi, kyles, Legnalegna55, LeMudCrab, Ljudbank, logant547, magnuswaker, mateusboga, mazlyn, micahlg, Modding, monotraum, morganpurkis, MrPokephile, NenadSimic, Nic3_one, Nox_Sound, nuncaconoci, orangesheepdog, oscaraudiogeek, pagancow, Paul368, pauliuw, PaulMorek, qubodup, rakurka, RazzDaSpazz, Reitanna, Rolly-SFX, rsn267, Ryanz-Official, samulis, shastrocks, sickfin, SilentStrikeZ, soularitysound, Soundscape_Leuphana, Spring Spring, super8ude, superfreq, Teebee_Deael, teeeece, thecluegeek, themightyglider, Thimras, This_Is_A_Hoax, tompallant, tonsil5, unfa, vabadus, wadaltmon
 
 
-THE LICENCE OF THE MICROSOFT ROCKETBOX AVATAR LIBRARY
+THE MIT LICENCE
 
-MIT License
+It holds for each of these:
 
-Copyright (c) 2020 Microsoft
+    Microsoft Rocketbox avatar library: Copyright (c) 2020 Microsoft
+    FidelityFX SDK 1.1.4: Copyright (C) 2024 Advanced Micro Devices, Inc.
+    AMD FSR SDK 2.4.0: Copyright (C) Advanced Micro Devices, Inc.
+    Jolt Physics: Copyright 2021 Jorrit Rouwe
+    Hash without Sine: Copyright (c) 2014 David Hoskins
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -175,28 +202,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
-THE LICENCE OF THE FIDELITYFX SDK
-
-MIT License
-
-Copyright (C) 2024 Advanced Micro Devices, Inc.
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files(the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and /or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions :
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
-THE SOFTWARE.
