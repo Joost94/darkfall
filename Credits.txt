@@ -87,6 +87,7 @@ Drawing: wgpu and naga, the gfx-rs developers. MIT or Apache 2.0
 Window, keys and mouse: winit, the winit contributors. Apache 2.0
 Menus: egui by Emil Ernerfeldt. MIT or Apache 2.0
 Physics: Rapier and Parry by Dimforge. Apache 2.0
+Friends finding each other over the internet: iroh by n0 and its contributors. MIT or Apache 2.0
 How wheels, gears and tracks behave: written after Jolt Physics, Copyright 2021 Jorrit Rouwe. MIT, in full at the end of this list
 Chance numbers in some shaders: after "Hash without Sine", Copyright (c) 2014 David Hoskins. MIT, in full at the end of this list
 Sound card: cpal, the RustAudio developers. Apache 2.0

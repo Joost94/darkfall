@@ -24,12 +24,17 @@ Versions before 0.6.0 were another program and cannot fetch this one. If you hav
 
 ## Playing together
 
-1. One of you opens a world, presses Esc, chooses **Friends** and puts **Friends can join** on Yes. The game shows the address to pass on.
-2. The others choose **Join a friend** and type that address.
+1. Choose **Friends** in the first menu, type your name and press **Go online**. All of you do that.
+2. One of you presses **Make a code** and passes it on. The other types it and presses **Add**. You do this only once.
+3. From then on the page shows who is there. Press **Join** beside a friend to go to their world, or **Ask to come** to have them in yours.
 
-In the same house this works as it is. Over the internet, a free private network such as Tailscale on every computer is easiest: use the address it gives the host's computer.
+Up to four of you can play in one world. Everybody needs the same version of the game; the first menu shows which one you have.
 
-Everybody needs the same version of the game. The first menu shows which one you have.
+There is no account, and we have no server: a world runs on the computer of whoever opened it. To find each other, the game uses a free relay of n0, the makers of the library [iroh](https://www.iroh.computer). If your routers do not allow a direct way, the whole game goes over that relay, which can be slower. The relay cannot read what you send, but it sees your internet address, and friends you are connected to can see it too. So give your code only to people you know. The game does not connect to friends or to the relay before you press **Go online**, and **Go offline** ends it.
+
+Without the internet, in the same house, you can also join by address: that is at the bottom of the same page.
+
+Playing between two homes has not been tested yet.
 
 The most important keys are in `Read me.txt`, in the game's folder; all of them are in the menu under **Keys**.
 
